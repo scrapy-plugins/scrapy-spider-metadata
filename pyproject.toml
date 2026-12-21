@@ -7,11 +7,11 @@ name = "scrapy-spider-metadata"
 description = "Utilities to extend Scrapy spiders with usable metadata."
 authors = [{name = "Zyte Group Ltd", email = "info@zyte.com"}]
 readme = "README.rst"
-license = {file = "LICENSE"}
+license = "MIT"
+license-files = ["LICENSE"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: BSD License",
     "Natural Language :: English",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
@@ -33,6 +33,12 @@ dynamic = ["version"]
 
 [project.urls]
 Source = "https://github.com/scrapy-plugins/scrapy-spider-metadata"
+Tracker = "https://github.com/scrapy-plugins/scrapy-spider-metadata/issues"
+Documentation = "https://scrapy-spider-metadata.readthedocs.io/"
+"Release Notes" = "https://scrapy-spider-metadata.readthedocs.io/en/latest/changes.html"
+
+[dependency-groups]
+docs = ["sphinx-rtd-theme"]
 
 [tool.setuptools]
 packages = ["scrapy_spider_metadata"]

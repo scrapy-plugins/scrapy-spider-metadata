@@ -19,3 +19,4 @@
 .tox/
 coverage.xml
 htmlcov/
+*.junit.xml

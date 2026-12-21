@@ -33,6 +33,12 @@ dynamic = ["version"]
 
 [project.urls]
 Source = "https://github.com/scrapy-plugins/scrapy-spider-metadata"
+Tracker = "https://github.com/scrapy-plugins/scrapy-spider-metadata/issues"
+Documentation = "https://scrapy-spider-metadata.readthedocs.io/"
+"Release Notes" = "https://scrapy-spider-metadata.readthedocs.io/en/latest/changes.html"
+
+[dependency-groups]
+docs = ["sphinx-rtd-theme"]
 
 [tool.setuptools]
 packages = ["scrapy_spider_metadata"]

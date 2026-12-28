@@ -7,4 +7,6 @@ extensions = [
     "sphinx_scrapy",
 ]
 
+html_theme = "sphinx_rtd_theme"
+
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]

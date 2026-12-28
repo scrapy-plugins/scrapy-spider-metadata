@@ -7,7 +7,7 @@ name = "scrapy-spider-metadata"
 description = "Utilities to extend Scrapy spiders with usable metadata."
 authors = [{name = "Zyte Group Ltd", email = "info@zyte.com"}]
 readme = "README.rst"
-license = "MIT"
+license = "BSD-3-Clause"
 license-files = ["LICENSE"]
 classifiers = [
     "Development Status :: 3 - Alpha",
